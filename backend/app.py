@@ -1,2 +1,2 @@
-name = input("saee")
-print("hello",saee)
+name = input("hello")
+print("hello",hello)
